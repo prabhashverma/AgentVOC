@@ -1,0 +1,12 @@
+# VoC Agent - CrewAI + Firecrawl stack
+# See docs/voc_agent_prd.md for product context.
+
+crewai>=0.80.0
+crewai-tools>=0.14.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+firecrawl-py>=1.0.0
+pydantic>=2.0.0
+
+# Optional: for local LLM or env loading
+python-dotenv>=1.0.0
